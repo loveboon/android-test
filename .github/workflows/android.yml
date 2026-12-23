@@ -35,7 +35,7 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: 配置 Gradle 缓存
+      - name: 配置 Gradle
         uses: gradle/actions/setup-gradle@v6
         with:
           # 接受使用条款以抑制缓存许可警告。
@@ -43,14 +43,13 @@ jobs:
           build-scan-terms-of-use-agree: 'yes'
           build-scan-publish: false
 
-      - name: 授予 gradlew 执行权限
-        run: chmod +x ./gradlew
+      - name: 授权 gradlew 执行权限
+        run: chmod +x gradlew
 
       - name: 编译 Debug APK
         run: ./gradlew --no-daemon :app:assembleDebug
 
       - name: 上传 Debug APK
-        if: success()
         uses: actions/upload-artifact@v7
         with:
           path: app/build/outputs/apk/debug/*.apk
