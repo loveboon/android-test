@@ -1,5 +1,4 @@
 <resources>
     <string name="app_name">My Application</string>
-    <string name="hello_world">Hello World!!\n测试pr\n追加commit冲突\n第二次测试pr</string>
+    <string name="hello_world">Hello World!!\n测试pr\n追加commit冲突\n第二次测试pr\n追加</string>
 </resources>
-
