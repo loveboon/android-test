@@ -1,4 +1,4 @@
 <resources>
     <string name="app_name">My Application</string>
-    <string name="hello_world!\n测试pr">Hello World!</string>
+    <string name="hello_world!\n测试pr\n追加commit">Hello World!</string>
 </resources>
